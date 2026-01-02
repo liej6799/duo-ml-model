@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./build.sh:*)",
+      "Bash(/home/joes/Development/duo-ml-model/examples/hello/build.sh:*)"
+    ]
+  }
+}
